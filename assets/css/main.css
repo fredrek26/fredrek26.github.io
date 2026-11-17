@@ -5,7 +5,7 @@ body
     background-attachment: fixed;
     background-size:cover;
     /* color: white; */
-    font-family: Roboto, Ubuntu, Cantarell, 'Open Sans';
+    font-family: Roboto, Ubuntu, Cantarell, 'Open Sans', Arial;
 }
 h1, h2, h3
 {
