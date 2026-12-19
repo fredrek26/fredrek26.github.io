@@ -1,0 +1,83 @@
+body
+{
+    background-color: black;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+a
+{
+    color: #FFD600;
+}
+
+/**
+    C L A S S E S
+**/
+.masterDiv
+{
+    /* border: 1px dotted grey; */
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 2rem;
+    max-width: 745px;
+    min-width: 300px;
+    width: 95%;
+}
+.borderBgrDiv
+{
+    background-color: red;
+    margin: 1px;
+    border-radius: 0px 0px 50px 50px;
+    padding-bottom: 1px;
+}
+.contentBgr
+{
+    background-color: #000;
+    margin: 2px;
+    border-radius: 0px 0px 50px 50px;
+    padding-bottom: 1px;
+}
+.navBarItem
+{
+    color: white;
+    text-decoration: none;
+}
+
+/**
+    I D S
+**/
+
+#headerDiv
+{
+    margin-bottom: -15px;
+}
+#headerImg
+{
+    width: 100%;
+}
+
+#navDiv
+{
+    padding-top: 5px;
+}
+#navGridDiv
+{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    text-align-last: center;
+    font-weight: 600;
+    max-width: 80%;
+    min-width: fit-content;
+    margin: auto;
+}
+#navGridItem
+{
+    padding: 5px;
+}
+#contentDiv
+{
+    margin: auto;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    width: 95%;
+    max-width: 600px;
+}
