@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furry 9000</title>
+
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.11/dist/htmx.min.js" integrity="sha384-2OatzQy1H+Zd/IIrjr1TcuDGqLXeHhbooAyJY1KdQMKnr4LZ22k31GBLdYKHmVjg" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="masterDiv" id="">
+        <header class="" id="headerDiv" hx-get="./assets/parts/header.html" hx-swap="innerHTML" hx-trigger="load">
+            <!-- header content to be inserted using htmx -->
+        </header>
+
+        <!-- 
+            we make a custom border with these neste divs. 
+            See main.css for how it's done
+        -->
+        <div class="borderBgrDiv" id=""> 
+            <div class="contentBgr" id="">
+
+                <nav class="" id="navDiv" hx-get="./assets/parts/nav.html" hx-swap="innerHTML" hx-trigger="load">
+                    <!-- navigation to be inserted using htmx -->
+                </nav> <!-- navDiv -->
+
+
+                <main class="" id="mainContentDiv">
+                    <img src="./assets/img/title der sender.png" alt="Der ender title" class="" id="pageTitleImg">
+
+                    <!--  CONTENT -->
+                </main> <!-- mainContentDiv -->
+
+            </div> <!-- contentBgr -->
+        </div> <!-- borderBgrDiv -->
+    </div> <!-- masterDiv -->
+</body>
+</html>

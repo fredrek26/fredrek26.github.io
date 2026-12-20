@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furry 9000 - Technik</title>
+
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.11/dist/htmx.min.js" integrity="sha384-2OatzQy1H+Zd/IIrjr1TcuDGqLXeHhbooAyJY1KdQMKnr4LZ22k31GBLdYKHmVjg" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="masterDiv" id="">
+        <header class="" id="headerDiv" hx-get="./assets/parts/header.html" hx-swap="innerHTML" hx-trigger="load">
+            <!-- header content to be inserted using htmx -->
+        </header>
+
+        <!-- 
+            we make a custom border with these neste divs. 
+            See main.css for how it's done
+        -->
+        <div class="borderBgrDiv" id=""> 
+            <div class="contentBgr" id="">
+
+                <nav class="" id="navDiv" hx-get="./assets/parts/nav.html" hx-swap="innerHTML" hx-trigger="load">
+                    <!-- navigation to be inserted using htmx -->
+                </nav> <!-- navDiv -->
+
+
+                <main class="" id="mainContentDiv">
+                    <img src="./assets/img/title technik.gif" alt="Der ender title" class="" id="pageTitleImg">
+                    <!--  CONTENT -->
+
+                    <div class="grid2cols" id="">
+                        <div class="gridItem" id="">
+                            <img src="./assets/img/cheetah small.jpg" alt="" class="" id="">
+                        </div>
+                        <div class="gridItem" id="">
+                            <span><strong> Cheetah  </strong> - An der Technik und am DJ-Mischpult sitzt Cheetah, der auch das Studio zur Verfügung stellt, aus dem Furry 8000 sendet. Er sorgt für den guten Mix und den reibungslosen Wechsel zwischen Songs, Jingles und der Moderation. Zusammen mit Eisfuchs bastelt er die Jingles, und ab und zu läßst er sich auch mal am Mikrofon hören. Auch die Technik sollte immer mit ausreichend Kaffee versorgt werden, damit nicht plötzlich alles stehen bleibt und der Moderator ganz alleine da sitzt....</span>
+                        </div>
+                    </div>
+                    
+                    <div class="grid2cols" id="">
+                        <div class="gridItem" id="">
+                            <img src="./assets/img/Jaryic small.jpg" alt="" class="" id="">
+                        </div>
+                        <div class="gridItem" id="">
+                            <span><strong> Jaryic  </strong> - unser Audio-Meister! Er sitzt neben Cheetah und bewacht mit Adleraugen die Technik, damit auch alles sauber und reibungslos läuft. Dazu gehören u.a. Aufgaben wie das Bewachen des Sendepegels, die Kontrolle über die Mikros, die Bedienung des Mischpults, und nebenbei dafür zu Sorgen, daß immer genügend Bier in der Nähe ist.</span>
+                        </div>
+                    </div>
+                    
+                    <div class="grid2cols" id="">
+                        <div class="gridItem" id="">
+                            <img src="./assets/img/lizard small.jpg" alt="" class="" id="">
+                        </div>
+                        <div class="gridItem" id="">
+                            <span><strong> Lizard   </strong> - Unser Haus und Hof Streaming-Magier, der dafür sorgt, daß jedes Bit unbeschadet bei euch ankommt.</spam>
+                            <br><br>
+                            <span> Vielen Dank an alle die wir hier vergessen haben!</span>
+                        </div>
+                    </div>
+                </main> <!-- mainContentDiv -->
+
+            </div> <!-- contentBgr -->
+        </div> <!-- borderBgrDiv -->
+    </div> <!-- masterDiv -->
+</body>
+</html>

@@ -7,12 +7,14 @@
 
     <link rel="stylesheet" href="./assets/css/main.css">
     <link rel="stylesheet" href="./assets/css/responsive.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.11/dist/htmx.min.js" integrity="sha384-2OatzQy1H+Zd/IIrjr1TcuDGqLXeHhbooAyJY1KdQMKnr4LZ22k31GBLdYKHmVjg" crossorigin="anonymous"></script>
 </head>
 <body>
     <div class="masterDiv" id="">
-        <div class="" id="headerDiv">
-            <img src="./assets/img/header.png" alt="header and logo" class="" id="headerImg">
-        </div>
+        <header class="" id="headerDiv" hx-get="./assets/parts/header.html" hx-swap="innerHTML" hx-trigger="load">
+            <!-- header content to be inserted using htmx -->
+        </header>
 
         <!-- 
             we make a custom border with these neste divs. 
@@ -21,26 +23,13 @@
         <div class="borderBgrDiv" id=""> 
             <div class="contentBgr" id="">
 
-                <div class="" id="navDiv">
-                    <hr>
-                    <div class="" id="navGridDiv">
-                        <div class="navGridItem" id=""> <a class="navBarItem" href="./index.html"> Der Sender     </a> </div>
-                        <div class="navGridItem" id=""> <a class="navBarItem" href="https://www.furry8000.de/02hmoderation.htm"> Moderation </a> </div>
-                        <div class="navGridItem" id=""> <a class="navBarItem" href="https://www.furry8000.de/03htechnik.htm"> Technik       </a> </div>
-                        <div class="navGridItem" id=""> <a class="navBarItem" href="https://www.furry8000.de/04htermine.htm"> Sendetermine   </a> </div>
-                        <div class="navGridItem" id=""> <a class="navBarItem" href="https://www.furry8000.de/06hkonfig.htm"> Konfiguration  </a> </div>
-                        <div class="navGridItem" id=""> <a class="navBarItem" href="https://www.furry8000.de/07hfaq.htm"> Haufige Fragen </a> </div>
-                        <div class="navGridItem" id=""> <a class="navBarItem" href="https://www.furry8000.de/08hdownloads.htm"> Downloads      </a> </div>
-                        <div class="navGridItem" id=""> <a class="navBarItem" href="https://www.furry8000.de/09hfotos.htm"> Fotos          </a> </div>
-                        <div class="navGridItem" id=""> <a class="navBarItem" href="https://www.furry8000.de/archiv/archiv.htm"> Archiv         </a> </div>
-                        <div class="navGridItem" id=""> <a class="navBarItem" href="https://www.furry8000.de/11hlinks.htm"> Links          </a> </div>
-                    </div>
-                    <hr>
-                </div> <!-- navDiv -->
+                <nav class="" id="navDiv" hx-get="./assets/parts/nav.html" hx-swap="innerHTML" hx-trigger="load">
+                    <!-- navigation to be inserted using htmx -->
+                </nav> <!-- navDiv -->
 
 
-                <div class="" id="contentDiv">
-                    <img src="./assets/img/title der sender.png" alt="Der ender title" class="" id="derSenderTitleImg">
+                <main class="" id="mainContentDiv">
+                    <img src="./assets/img/title der sender.png" alt="Der ender title" class="" id="pageTitleImg">
 
                     <p>Furry 8000 ist ein kleiner Web-Radiosender, der aus einer simplen Spielerei entstanden ist. Eigentlich wollte Cheetah nur mal ausprobieren, wie das mit dem Streaming über Shoutcast funktioniert, aber aus den fünf Minuten Testbetrieb wurden dann drei Stunden Radioprogramm. Wir hatten so viel Spaß daran, und auch unsere Hörer haben uns so sehr motiviert, dass wir beschlossen, dies noch einmal zu wiederholen. Das Ergebnis ist dieser kleine Webcast-Sender, der sich im Besonderen an die deutschsprachigen Furries im Furnet richtet.</p>
 
@@ -77,7 +66,7 @@
 
                     <p>Chattet mit uns auf <a href="https://discord.gg/WF2JTtry" target="_BLANK">Discord</a></p>
                     <p>Oder - schaut bei uns ins Studio auf <a href="https://www.twitch.tv/cheetah_spottycat">Twitch</a>! </p>
-                </div> <!-- contentDiv -->
+                </main> <!-- mainContentDiv -->
 
             </div> <!-- contentBgr -->
         </div> <!-- borderBgrDiv -->

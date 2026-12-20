@@ -42,6 +42,17 @@ a
     text-decoration: none;
 }
 
+.grid2cols
+{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: 15px;
+    width: 100%;
+    margin-top: 15px;
+    margin-bottom: 25px;
+    align-items: center;
+}
+
 /**
     I D S
 **/
@@ -49,7 +60,7 @@ a
 {
     margin-bottom: -15px;
 }
-#headerImg, #derSenderTitleImg
+#headerImg, #pageTitleImg
 {
     width: 100%;
 }
@@ -72,7 +83,7 @@ a
 {
     padding: 5px;
 }
-#contentDiv
+#mainContentDiv
 {
     margin: auto;
     padding-top: 15px;

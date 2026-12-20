@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furry 9000 - Moderation</title>
+
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.11/dist/htmx.min.js" integrity="sha384-2OatzQy1H+Zd/IIrjr1TcuDGqLXeHhbooAyJY1KdQMKnr4LZ22k31GBLdYKHmVjg" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="masterDiv" id="">
+        <header class="" id="headerDiv" hx-get="./assets/parts/header.html" hx-swap="innerHTML" hx-trigger="load">
+            <!-- header content to be inserted using htmx -->
+        </header>
+
+        <!-- 
+            we make a custom border with these neste divs. 
+            See main.css for how it's done
+        -->
+        <div class="borderBgrDiv" id=""> 
+            <div class="contentBgr" id="">
+
+                <nav class="" id="navDiv" hx-get="./assets/parts/nav.html" hx-swap="innerHTML" hx-trigger="load">
+                    <!-- navigation to be inserted using htmx -->
+                </nav> <!-- navDiv -->
+
+
+                <main class="" id="mainContentDiv">
+                    <img src="./assets/img/title moderation.gif" alt="Der ender title" class="" id="pageTitleImg">
+                    <!--  CONTENT -->
+
+                    <div class="grid2cols" id="">
+                        <div class="gridItem" id="">
+                            <img src="./assets/img/eisfuchs small.jpg" alt="" class="" id="">
+                        </div>
+                        <div class="gridItem" id="">
+                            <span><strong> Eisfuchs </strong> - Hauptmoderator und lausige Sprüche-Klopfer. Er sitzt während der gesamten Zeit am Mikrofon und zermartert sich das Hirn über eine halbwegs ansprechende Moderation, während er versucht, nicht allzu oft über Worte zu stolpern. Wenn ihr eurem Moderator etwas Gutes tun wollt, dann schickt ihm ab und zu mal einen Kaffee, damit er wach bleibt.</span>
+                        </div>
+                    </div>
+                    
+                    <div class="grid2cols" id="">
+                        <div class="gridItem" id="">
+                            <img src="./assets/img/akeela small.jpg" alt="" class="" id="">
+                        </div>
+                        <div class="gridItem" id="">
+                            <span><strong> Akeela </strong> - Seit einiger Zeit Gast bei Furry 8000 und hat sich seinen Platz am zweiten Moderationsmikrofon mehr als verdient. Auch er saugt sich ständig neuen Unsinn aus den Pfoten, zieht tiefschürfende Erkenntnisse aus einer Dose Bier und unterstützt den Rest des Teams mit kulinarischen Genüssen, wenn er gerade mal nicht am Mikro sitzt.</span>
+                        </div>
+                    </div>
+                    
+                    <div class="grid2cols" id="">
+                        <div class="gridItem" id="">
+                            <img src="./assets/img/cheetah small.jpg" alt="" class="" id="">
+                        </div>
+                        <div class="gridItem" id="">
+                            <span><strong> Cheetah  </strong> - Inzwischen mehr als nur Techniker. Auch Cheetah greift immer häufiger zum Mikrofon. Zudem ist er zusammen mit Eisfuchs hauptverantwortlich für die Erstellung und Aufnahme der Jingles, ebenso ist er zuständig für die Auswahl der Musikstücke.</spam>
+                        </div>
+                    </div>
+                </main> <!-- mainContentDiv -->
+
+            </div> <!-- contentBgr -->
+        </div> <!-- borderBgrDiv -->
+    </div> <!-- masterDiv -->
+</body>
+</html>
